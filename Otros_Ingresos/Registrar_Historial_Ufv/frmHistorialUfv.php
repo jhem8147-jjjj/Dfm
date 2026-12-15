@@ -76,8 +76,8 @@ echo "";
               <td><input type="text" name="txtValor" id="txtValor" style="width:250px; height:20px" placeholder="VALOR DE LA UFV" required />
                 <input name="txtSW" type="hidden" id="txtSW" value="1" />
               </td>
-              <td><a href="https://www.bcb.gob.bo/?q=servicios/ufv/datos_estadisticos" target="_new"><img src="../Img/bcb.gif" alt="VER UFV EN BANCO CENTRAL DE BOLIVIA" width="31" height="31" /></a></td>
-              <td><a href="https://www.bcb.gob.bo/?q=servicios/ufv/datos_estadisticos" title="VER UFV EN BANCO CENTRAL DE BOLIVIA" target="_new">Cotización Ufv's</a></td>
+              <td><a href="https://www.bcb.gob.bo/librerias/indicadores/ufv/ultimo.php" target="_new"><img src="../Img/bcb.gif" alt="VER UFV EN BANCO CENTRAL DE BOLIVIA" width="31" height="31" /></a></td>
+              <td><a href="https://www.bcb.gob.bo/librerias/indicadores/ufv/ultimo.php" title="VER UFV EN BANCO CENTRAL DE BOLIVIA" target="_new">Cotización Ufv's</a></td>
             </tr>
             <tr>
               <td align="right">&nbsp;</td>
