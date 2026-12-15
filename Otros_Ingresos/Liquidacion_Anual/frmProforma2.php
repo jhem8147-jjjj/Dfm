@@ -2,11 +2,13 @@
 require_once('../Control_Sesiones_Forms/Loading.php'); require '../Conexion_BD/Dbms.php';
 $GESTION=date('Y');
 //crea carpeta
-$serv = $_SERVER['DOCUMENT_ROOT'] . "/DFM/Otros_Ingresos/Liquidacion_Anual/Reportes/";
+$serv = rtrim($_SERVER['DOCUMENT_ROOT'], '/\\') . "/Otros_Ingresos/Liquidacion_Anual/Reportes/";
 $ruta = $serv . $GESTION;
-if(!file_exists($ruta))
-{
-mkdir ($ruta);
+if (!is_dir($ruta) && !mkdir($ruta, 0755, true) && !is_dir($ruta)) {
+    die("NO SE PUDO CREAR EL DIRECTORIO DE REPORTES.");
+}
+if (!is_writable($ruta)) {
+    die("EL DIRECTORIO DE REPORTES NO TIENE PERMISOS DE ESCRITURA.");
 }
 
 $res=mysql_query("select * from nros_correlativos ");while($ro=mysql_fetch_array($res)){
